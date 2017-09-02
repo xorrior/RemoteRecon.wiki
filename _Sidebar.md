@@ -1,5 +1,4 @@
 ## Building Remote Recon
-1. [[Prerequisites|Prerequisites]]
 1. [[Dependencies|Dependencies]]
 1. [[Build Process|BuildProcess]]
 
