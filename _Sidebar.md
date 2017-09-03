@@ -4,6 +4,6 @@
 1. [[Build Process|Build Process]]
 
 ## Deployment / Execution
-1. [[Installation with Wmi Event Subscription|Installation]]
+1. [[Installation and Execution|Installation]]
 1. [[Capabilities|Capabilities]]
 1. [[Removal|Removal]]
