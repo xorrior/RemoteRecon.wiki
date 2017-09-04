@@ -1,6 +1,6 @@
 ## Remote Recon Post-ex Capabilities
 
-Remote Recon maintains some of the more common post-exploitation modules like the ability to take screenshots, keylogging, token impersonation, dll/shellcode injection, and powershell execution. Most of these capabilities are well documented elsewhere, so there it isn't necessary to cover them in detail here. Lets use the process injection and keylogging modules as examples to briefly cover how commands are tasked to the agent. 
+Remote Recon maintains some of the more common post-exploitation modules like the ability to take screenshots, keylogging, token impersonation, dll/shellcode injection, and powershell execution. Most of these capabilities are well documented elsewhere, so it isn't necessary to cover all of them in detail here. Lets use the process injection and keylogging modules as examples to briefly cover how commands are tasked to the agent. 
 
 All commands and their arguments are stored in the command and args key values respectively. Additional arguments are stored in the run key. Command results are not immediately returned but stored in the registry for retrieval at the user's discretion. 
 
@@ -12,4 +12,12 @@ When executing the Invoke-ShellcodeInject function, the object returned will con
 
 ![ShellcodeInject](https://i.imgur.com/M1acPhF.png)  
 
-![Empire-AgentRcvd](https://i.imgur.com/aWZEh7q.png)
+![Empire-AgentRcvd](https://i.imgur.com/aWZEh7q.png)  
+
+#### Keylogging  
+
+The Get-Keystrokes and the Get-Screenshot functions are executed in a similar fashion. The native library is patched with a keylog or screenshot command, then injected into the target process to load the CLR and load the RemoteReconKS assembly in memory. Data is returned to RemoteReconCore via named pipes. Once we issue the Get-Keystrokes command, we can periodically retrieve the results or continuously poll the agent. 
+
+![Keylog task](https://i.imgur.com/3SAvKok.png)  
+
+![Keylog Results](https://i.imgur.com/Y7VDfLn.png)
