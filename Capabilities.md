@@ -1,0 +1,3 @@
+## Remote Recon Post-ex Capabilities
+
+Remote Recon maintains some of the more common post-exploitation modules like the ability to take screenshots, keylogging, token impersonation, dll/shellcode injection, and powershell execution. Most of these capabilities are well documented elsewhere, so there it isn't necessary to cover them in detail here. Lets use the injection modules as example to briefly cover how commands are tasked to the agent.  
