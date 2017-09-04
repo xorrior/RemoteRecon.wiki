@@ -12,4 +12,4 @@ When the Native build is complete, powershell is used to base64 encode the class
 
 ![RemoteRecon js and ps1](https://i.imgur.com/PT2SRac.png)  
 
-RemoteRecon is now fully weaponized and ready to use. 
+RemoteRecon is now fully weaponized and ready to use. Of course you can skip this entire process and use the pre-built RemoteRecon.ps1 script :)
