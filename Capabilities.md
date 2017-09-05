@@ -47,3 +47,7 @@ The Invoke-Impersonation function obtains a process token and then used to creat
 
 ![Token-Impersnation](https://i.imgur.com/3D5KvFr.png)
 
+
+#### Remote Recon removal  
+
+The Uninstall-RemoteRecon function can be used for removal. All registry key values will be deleted under the pre-defined registry path, starting with the Run value. Once that key is removed, the agent will halt execution. 
