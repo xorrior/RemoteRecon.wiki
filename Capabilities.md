@@ -27,7 +27,15 @@ The Get-Keystrokes and the Get-Screenshot functions are executed in a similar fa
 #### Powershell  
 The Invoke-PowerShellCmd function will execute Powershell command via the Runspaces class in the System.Management.Automation namespace. This provides flexibility in how the user may want to complete additional tasks (File transfers, Webcam access, Microphone access, etc.). 
 
+![powershellexecution](https://i.imgur.com/nnxvrP6.png)
+
 #### Import Powershell scripts  
-Similar to Empire's scriptimport and Cobaltstrike's powershell-import commands, the Import-Script function will hold any powershell script in memory. This allows access to any functions within the script when running the Invoke-PowerShellCmd function. 
+Similar to Empire's scriptimport and Cobaltstrike's powershell-import commands, the Import-Script function will hold any powershell script in memory. This allows access to any functions within the script when running the Invoke-PowerShellCmd function.  
+
+![Powershell-import-mimikatz](https://i.imgur.com/n1ifEbY.png)  
+
+![powershell-mimikatz-cmd](https://i.imgur.com/M6ZLl0f.png)
+
+![powershell-mimikatz](https://i.imgur.com/XlYI6HI.png)
 
 #### Token Impersonation
