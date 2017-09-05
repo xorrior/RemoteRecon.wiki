@@ -43,7 +43,7 @@ Similar to Empire's scriptimport and Cobaltstrike's powershell-import commands, 
 ![powershell-mimikatz](https://i.imgur.com/XlYI6HI.png)
 
 #### Token Impersonation  
-The Invoke-Impersonation function obtains a process token and then used to create a new System.Security.Principal.WindowsIdentity object. The new user context will be returned as a result. You can use the Remove-Token command to revert to a SYSTEM context. 
+The Invoke-Impersonation function obtains a process token and then used to create a new System.Security.Principal.WindowsIdentity object. The new user context will be returned as a result. You can use the Remove-Token command to revert to SYSTEM context. 
 
 ![Token-Impersnation](https://i.imgur.com/3D5KvFr.png)
 
