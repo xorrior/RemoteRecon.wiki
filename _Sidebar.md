@@ -6,4 +6,3 @@
 ## Using Remote Recon
 1. [[Installation and Execution|Installation]]
 1. [[Capabilities|Capabilities]]
-1. [[Removal|Removal]]
