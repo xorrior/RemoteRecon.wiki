@@ -24,6 +24,10 @@ The Get-Keystrokes and the Get-Screenshot functions are executed in a similar fa
 
 #### Screenshot  
 
+The Get-Screenshot function follows the same method of execution as the Get-Keystrokes function. When retrieving the result, if the ImageSavePath parameter is not specified, a base64 encoded string will be returned. 
+
+![screenshot](https://i.imgur.com/q136EeB.png)
+
 #### Powershell  
 The Invoke-PowerShellCmd function will execute Powershell command via the Runspaces class in the System.Management.Automation namespace. This provides flexibility in how the user may want to complete additional tasks (File transfers, Webcam access, Microphone access, etc.). 
 
@@ -38,4 +42,8 @@ Similar to Empire's scriptimport and Cobaltstrike's powershell-import commands, 
 
 ![powershell-mimikatz](https://i.imgur.com/XlYI6HI.png)
 
-#### Token Impersonation
+#### Token Impersonation  
+The Invoke-Impersonation function obtains a process token and then used to create a new System.Security.Principal.WindowsIdentity object. The new user context will be returned as a result. You can use the Remove-Token command to revert to a SYSTEM context. 
+
+![Token-Impersnation](https://i.imgur.com/3D5KvFr.png)
+
